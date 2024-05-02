@@ -1,4 +1,4 @@
-**Server IP** : **__play.thegrotto.gg_**
+**Server IP** : **__play.thegrotto.gg__**
 
 **Discord** : **dsc.gg/thegrotto**
 
