@@ -54,3 +54,11 @@ This list encompasses the most commonly used commands a player has access to **b
 * /jm
 * /quests random
 * /quests started
+* /mcinspect <player_name>
+* /mcmmo
+* /mcinfo <subskill>
+* /mctop
+* /mccooldowns
+* /mcability
+* /mctop <skill>
+* /mcrank
