@@ -1,7 +1,12 @@
-**Server IP** : **__play.thegrotto.gg__**
+## Overview
+***
+* [Player Commands](https://github.com/TheGrottoGG/TheGrotto/wiki/Player-Commands)
 
-**Discord** : **dsc.gg/thegrotto**
+## New Items & Recipes
+***
+* [Fishing](https://github.com/TheGrottoGG/TheGrotto/wiki/Custom-Fish)
+* [Food Items](https://github.com/TheGrottoGG/TheGrotto/wiki/Custom-Food)
 
-**Store** : **store.thegrotto.gg**
-
-**Livemap** : **play.thegrotto.gg:8778**
+## Dungeons
+***
+* [Ancient Caverns](https://github.com/TheGrottoGG/TheGrotto/wiki/Dungeon---Ancient-Caverns)
