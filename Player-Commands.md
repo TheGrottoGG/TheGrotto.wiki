@@ -1,7 +1,7 @@
 This list encompasses the most commonly used commands a player has access to **by default**.  As you progress through the in-game **/levels**, more commands and perks are unlocked.
 
 
-(*List compiled by* **Messi10_1**!*)
+(*List compiled by* **Messi10_1**)
 
 
 **Player Commands**
