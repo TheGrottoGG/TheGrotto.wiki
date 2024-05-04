@@ -1,4 +1,5 @@
 # Overview
+### [Seasons](https://github.com/TheGrottoGG/TheGrotto/wiki/Seasons)
 ### [Player Commands](https://github.com/TheGrottoGG/TheGrotto/wiki/Player-Commands)
 
 # New Items & Recipes
