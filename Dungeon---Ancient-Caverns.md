@@ -10,6 +10,7 @@ The dungeon features three separate loot rooms, one hidden behind a puzzle, a pa
 
 **Type** : Boss / **Mob** : Warden / **Name** : Lorfen, The Ancient
 **Health** : 2400 / **Damage** : 28 / **Armor** : 10
+
 **Potential Drops**
 * Experience 1500-2100 100%
 * Netherire Ingot 4-6 90%
@@ -27,6 +28,7 @@ The dungeon features three separate loot rooms, one hidden behind a puzzle, a pa
 
 **Type** : Minion / **Mob** : Drowned / **Name** : Drowned Soul
 **Health** : 22 / **Damage** : 8
+
 **Potential Drops**
 * Experience 65-95 100%
 * Iron Ingot 1-3 6%
@@ -37,6 +39,7 @@ The dungeon features three separate loot rooms, one hidden behind a puzzle, a pa
 
 **Type** : Minion / **Mob** : Stray / **Name** : Rattling Soul
 **Health** : 22 / **Damage** : 8
+
 **Potential Drops**
 * Experience 65-95 100%
 * Iron Ingot 1-3 6%
@@ -47,6 +50,7 @@ The dungeon features three separate loot rooms, one hidden behind a puzzle, a pa
 
 **Type** : Minion / **Mob** : Zombie / **Name** : Undead Soul
 **Health** : 22 / **Damage** : 8
+
 **Potential Drops**
 * Experience 65-95 100%
 * Iron Ingot 1-3 10%
