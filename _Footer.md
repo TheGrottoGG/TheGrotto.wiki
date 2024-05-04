@@ -1,0 +1,1 @@
+**The Grotto** is a survival based **Minecraft** server with **no official affiliation** with **Mojang**, **Microsoft**, or **PaperMC**.
