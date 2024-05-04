@@ -8,7 +8,7 @@ The dungeon features three separate loot rooms, one hidden behind a puzzle, a pa
 
 ***
 
-**Type** : Boss / **Mob** : Warden / **Name** : Lorfen, The Ancient
+**Type** : Boss / **Mob** : Warden / **Name** : Lorfen, The Ancient / 
 **Health** : 2400 / **Damage** : 28 / **Armor** : 10
 
 **Potential Drops**
@@ -26,7 +26,7 @@ The dungeon features three separate loot rooms, one hidden behind a puzzle, a pa
 * Lorfen's Broadsword 1 1%
 
 
-**Type** : Minion / **Mob** : Drowned / **Name** : Drowned Soul
+**Type** : Minion / **Mob** : Drowned / **Name** : Drowned Soul / 
 **Health** : 22 / **Damage** : 8
 
 **Potential Drops**
@@ -37,7 +37,7 @@ The dungeon features three separate loot rooms, one hidden behind a puzzle, a pa
 * Iron Boots 1 6%
 * Trident 1 6%
 
-**Type** : Minion / **Mob** : Stray / **Name** : Rattling Soul
+**Type** : Minion / **Mob** : Stray / **Name** : Rattling Soul / 
 **Health** : 22 / **Damage** : 8
 
 **Potential Drops**
@@ -48,7 +48,7 @@ The dungeon features three separate loot rooms, one hidden behind a puzzle, a pa
 * Iron Boots 1 6%
 * Bow 1 6%
 
-**Type** : Minion / **Mob** : Zombie / **Name** : Undead Soul
+**Type** : Minion / **Mob** : Zombie / **Name** : Undead Soul / 
 **Health** : 22 / **Damage** : 8
 
 **Potential Drops**
