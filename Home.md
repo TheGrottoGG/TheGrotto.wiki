@@ -14,9 +14,7 @@ We hope to see you **in-game**, and *as always*,
 
 ## Important Links
 
-[Discord](https://dsc.gg/thegrotto)
-
-[Livemap](http://play.thegrotto.gg:8778/)
-
+[Discord](https://dsc.gg/thegrotto)   
+[Livemap](http://play.thegrotto.gg:8778/)   
 [Store](https://store.thegrotto.gg/)
 
