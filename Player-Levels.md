@@ -1,3 +1,8 @@
+# What Are Levels
+### Players can progress through the **/levels** menu to unlock a variety of **commands**, **perks**, and other **rewards** by accumulating a mixed-requirement of **Playtime Hours** and **Server Votes**.
+
+***
+
 # Level One
 ## Unlock Requirement : **DEFAULT**
 
