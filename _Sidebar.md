@@ -1,5 +1,6 @@
 # Overview
 ### [Seasons](https://github.com/TheGrottoGG/TheGrotto/wiki/Seasons)
+### [Rules](https://github.com/TheGrottoGG/TheGrotto/wiki/Server-Rules)
 
 # Commands & Perks
 ### [Default](https://github.com/TheGrottoGG/TheGrotto/wiki/Player-Commands)
