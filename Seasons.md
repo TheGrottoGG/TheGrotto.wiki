@@ -1,4 +1,6 @@
 **The Grotto** is currently on **__Season One__**, this season ends **AUGUST 31**
+
+
 **The Grotto** server is a **season-based** experience.
 
 The goal of our **seasons** is to **keep the server fresh** and give opportunities to both **new**, and **returning**, players to make their marks.
